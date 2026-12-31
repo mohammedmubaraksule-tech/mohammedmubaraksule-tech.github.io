@@ -1,0 +1,1564 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mubarak Sule Mohammed | Computer Scientist, Developer & EdTech Innovator</title>
+
+    <meta name="description" content="Official portfolio of Mubarak Sule Mohammed, Cameroonian Computer Science enthusiast, Python developer, EdTech innovator, academic achiever and STEM mentor. Explore his Cameroon GCE achievements, 0795 CS Studio and engineering projects.">
+
+    <meta name="keywords" content="Mubarak Sule Mohammed, Mubarak Mohammed, Cameroon, Computer Science, Python Developer, EdTech, 0795 CS Studio, Cameroon GCE, A-Level, O-Level, STEM Education, Software Engineering">
+
+    <meta name="author" content="Mubarak Sule Mohammed">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="canonical" href="https://mohammedmubaraksule-tech.github.io/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mubarak Sule Mohammed | Developer & EdTech Innovator">
+    <meta property="og:description" content="Exploring Computer Science, building educational technology and empowering the next generation of STEM learners in Cameroon.">
+    <meta property="og:url" content="https://mohammedmubaraksule-tech.github.io/">
+    <meta property="og:site_name" content="Mubarak Sule Mohammed">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mubarak Sule Mohammed | Portfolio">
+    <meta name="twitter:description" content="Computer Science, Python development, educational technology and STEM mentorship.">
+
+    <style>
+        :root {
+            --navy: #0f172a;
+            --blue: #0056D2;
+            --blue-light: #eaf2ff;
+            --white: #ffffff;
+            --background: #f8fafc;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --success: #0f766e;
+            --radius: 14px;
+            --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 85px;
+        }
+
+        body {
+            font-family: Inter, -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
+
+        /* Navigation */
+
+        header {
+            background: rgba(15, 23, 42, 0.97);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+        }
+
+        nav {
+            min-height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: #60a5fa;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            font-size: 0.87rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: white;
+        }
+
+        /* Hero */
+
+        .hero {
+            background:
+                radial-gradient(circle at 85% 15%, rgba(0, 86, 210, 0.25), transparent 35%),
+                linear-gradient(135deg, #0f172a 0%, #172d50 100%);
+            color: white;
+            padding: 110px 0 100px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            color: #93c5fd;
+            background: rgba(59, 130, 246, 0.12);
+            border: 1px solid rgba(147, 197, 253, 0.25);
+            padding: 7px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 7vw, 4.5rem);
+            line-height: 1.12;
+            letter-spacing: -2px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero-description {
+            max-width: 680px;
+            color: #cbd5e1;
+            font-size: 1.12rem;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px 22px;
+            border-radius: 9px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--blue);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #0044a8;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid #64748b;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Highlights */
+
+        .highlights {
+            position: relative;
+            margin-top: -35px;
+        }
+
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .highlight-card {
+            background: white;
+            padding: 24px 18px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .highlight-card strong {
+            display: block;
+            font-size: 1.8rem;
+            color: var(--blue);
+            line-height: 1.3;
+        }
+
+        .highlight-card span {
+            color: var(--muted);
+            font-size: 0.8rem;
+        }
+
+        /* General sections */
+
+        section {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .section-heading .label {
+            display: block;
+            color: var(--blue);
+            text-transform: uppercase;
+            font-size: 0.76rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 9px;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            letter-spacing: -1px;
+            line-height: 1.25;
+        }
+
+        .section-heading p {
+            max-width: 680px;
+            margin-top: 12px;
+            color: var(--muted);
+        }
+
+        /* About */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .about-text p {
+            margin-bottom: 16px;
+        }
+
+        .about-panel {
+            background: var(--navy);
+            color: white;
+            border-radius: var(--radius);
+            padding: 28px;
+        }
+
+        .about-panel h3 {
+            font-size: 1.15rem;
+            margin-bottom: 15px;
+        }
+
+        .about-panel ul {
+            list-style: none;
+        }
+
+        .about-panel li {
+            padding: 9px 0;
+            color: #cbd5e1;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+        }
+
+        .about-panel li:last-child {
+            border-bottom: none;
+        }
+
+        /* Academic */
+
+        .academic-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .academic-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow);
+        }
+
+        .academic-card h3 {
+            color: var(--navy);
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+
+        .academic-card .score {
+            color: var(--blue);
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 16px 0 5px;
+        }
+
+        .academic-card .subtitle {
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        .grade-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .grade {
+            padding: 6px 11px;
+            background: var(--blue-light);
+            color: #174ea6;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            font-weight: 650;
+        }
+
+        .academic-note {
+            background: #eff6ff;
+            border-left: 4px solid var(--blue);
+            padding: 17px 20px;
+            margin-top: 22px;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Honors */
+
+        .honors-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .honor-card {
+            background: white;
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            display: flex;
+            gap: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .honor-icon {
+            flex-shrink: 0;
+            width: 45px;
+            height: 45px;
+            display: grid;
+            place-items: center;
+            background: var(--blue-light);
+            color: var(--blue);
+            border-radius: 10px;
+            font-size: 1.2rem;
+        }
+
+        .honor-card h3 {
+            color: var(--navy);
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .honor-card p {
+            color: var(--muted);
+            font-size: 0.86rem;
+        }
+
+        /* Projects */
+
+        .projects {
+            background: #f1f5f9;
+        }
+
+        .featured-project {
+            background: linear-gradient(135deg, #0f172a, #173968);
+            border-radius: 20px;
+            padding: 42px;
+            color: white;
+            margin-bottom: 25px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .featured-project::after {
+            content: "0795";
+            position: absolute;
+            right: 15px;
+            bottom: -45px;
+            font-size: 9rem;
+            font-weight: 900;
+            color: rgba(255,255,255,0.045);
+            pointer-events: none;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background: rgba(96,165,250,0.16);
+            color: #93c5fd;
+            border: 1px solid rgba(147,197,253,0.25);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 17px;
+        }
+
+        .featured-project h3 {
+            font-size: clamp(1.7rem, 4vw, 2.5rem);
+            margin-bottom: 13px;
+        }
+
+        .featured-project p {
+            max-width: 720px;
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .project-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        .project-stats strong {
+            display: block;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .project-stats span {
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 18px 0 25px;
+        }
+
+        .tech {
+            padding: 6px 11px;
+            border: 1px solid rgba(255,255,255,0.2);
+            color: #dbeafe;
+            border-radius: 5px;
+            font-size: 0.78rem;
+        }
+
+        .project-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .project-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(15,23,42,0.09);
+        }
+
+        .project-card h3 {
+            color: var(--navy);
+            margin-bottom: 9px;
+            font-size: 1.1rem;
+        }
+
+        .project-card p {
+            font-size: 0.88rem;
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+
+        .project-card .tech {
+            color: var(--blue);
+            border-color: #dbeafe;
+            background: #eff6ff;
+        }
+
+        /* Leadership */
+
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .leadership-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 27px;
+        }
+
+        .leadership-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+            font-size: 1.08rem;
+        }
+
+        .leadership-card p {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .impact-number {
+            display: block;
+            color: var(--blue);
+            font-size: 1.65rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        /* Skills */
+
+        .skills {
+            background: white;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 22px;
+        }
+
+        .skill-card h3 {
+            color: var(--navy);
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .skill-card p {
+            color: var(--muted);
+            font-size: 0.87rem;
+        }
+
+        /* Contact */
+
+        .contact {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 75px 0;
+        }
+
+        .contact h2 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 12px;
+        }
+
+        .contact p {
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 25px;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        footer {
+            background: #080f1e;
+            color: #94a3b8;
+            padding: 22px 0;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+
+        footer a {
+            color: #93c5fd;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 850px) {
+            .nav-links {
+                gap: 14px;
+            }
+
+            .nav-links a {
+                font-size: 0.78rem;
+            }
+
+            .highlight-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                justify-content: center;
+                padding: 14px 0;
+                gap: 10px;
+            }
+
+            .nav-links {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 10px 17px;
+            }
+
+            .hero {
+                padding: 75px 0 75px;
+            }
+
+            .hero h1 {
+                letter-spacing: -1.5px;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .academic-grid,
+            .honors-grid,
+            .project-grid,
+            .leadership-grid,
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-project {
+                padding: 27px 22px;
+            }
+
+            .highlight-card {
+                padding: 19px 10px;
+            }
+
+            .highlight-card strong {
+                font-size: 1.5rem;
+            }
+
+            .honor-card {
+                padding: 20px;
+            }
+
+            .project-stats {
+                gap: 18px;
+            }
+
+            .about-panel {
+                padding: 23px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mubarak Sule Mohammed",
+        "url": "https://mohammedmubaraksule-tech.github.io/",
+        "description": "Cameroonian Computer Science enthusiast, Python developer, EdTech innovator and STEM mentor.",
+        "nationality": {
+            "@type": "Country",
+            "name": "Cameroon"
+        },
+        "knowsAbout": [
+            "Computer Science",
+            "Python Programming",
+            "Educational Technology",
+            "Software Development",
+            "Artificial Intelligence",
+            "STEM Education",
+            "Computer Science Education"
+        ],
+        "sameAs": [
+            "https://github.com/mohammedmubaraksule-tech",
+            "https://mubarak-0795.streamlit.app/"
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <nav class="container" aria-label="Main navigation">
+        <a href="#home" class="logo">Mubarak<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#honors">Honors</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <span class="eyebrow">
+                COMPUTER SCIENCE · EDUCATION · ENGINEERING
+            </span>
+
+            <h1>
+                Mubarak Sule <span>Mohammed.</span>
+            </h1>
+
+            <p class="hero-description">
+                A Cameroonian Computer Science enthusiast, Python developer
+                and EdTech innovator passionate about transforming complex
+                ideas into practical solutions. I build technology, explore
+                the science behind it and create opportunities for others
+                to learn.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    Explore My Projects →
+                </a>
+
+                <a href="https://github.com/mohammedmubaraksule-tech"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    GitHub Profile
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+
+    <div class="container highlights">
+        <div class="highlight-grid">
+
+            <div class="highlight-card">
+                <strong>24/25</strong>
+                <span>Cameroon GCE A-Level Points</span>
+            </div>
+
+            <div class="highlight-card">
+                <strong>31/33</strong>
+                <span>Cameroon GCE O-Level Points</span>
+            </div>
+
+            <div class="highlight-card">
+                <strong>2,000+</strong>
+                <span>Revision Questions in 0795 CS Studio</span>
+            </div>
+
+            <div class="highlight-card">
+                <strong>400+</strong>
+                <span>A-Level CS Students Mentored</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="label">Introduction</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p>
+                        My name is <strong>Mubarak Sule Mohammed</strong>.
+                        I am a young Cameroonian aspiring computer scientist
+                        with a deep interest in programming, engineering,
+                        artificial intelligence and the intersection of
+                        technology and education.
+                    </p>
+
+                    <p>
+                        My academic journey has been shaped by curiosity
+                        and a desire to understand how things work.
+                        Whether investigating a physics phenomenon,
+                        tracing a recursive Python function or exploring
+                        how computer systems process information, I enjoy
+                        moving beyond memorising concepts to understanding
+                        the principles behind them.
+                    </p>
+
+                    <p>
+                        I am particularly interested in building accessible
+                        educational technology. Through programming and
+                        peer mentorship, I have worked to make Computer
+                        Science more approachable for students preparing
+                        for the Cameroon General Certificate of Education
+                        examinations.
+                    </p>
+
+                    <p>
+                        My long-term interests include software engineering,
+                        intelligent systems, data-driven applications and
+                        the practical application of Computer Science to
+                        challenges in education and society.
+                    </p>
+
+                </div>
+
+                <aside class="about-panel">
+                    <h3>Areas of Interest</h3>
+
+                    <ul>
+                        <li>Software Engineering and Backend Development</li>
+                        <li>Python Programming</li>
+                        <li>Artificial Intelligence and Intelligent Systems</li>
+                        <li>Educational Technology (EdTech)</li>
+                        <li>Computer Systems and Architecture</li>
+                        <li>Computational Biology and Data Science</li>
+                        <li>STEM Education and Peer Learning</li>
+                    </ul>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ACADEMIC ACHIEVEMENTS -->
+
+    <section id="academics">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="label">Academic Excellence</span>
+                <h2>Academic Achievements & Cameroon GCE Results</h2>
+
+                <p>
+                    A strong academic foundation across the sciences,
+                    mathematics and computing in the Cameroon General
+                    Certificate of Education system.
+                </p>
+            </div>
+
+            <div class="academic-grid">
+
+                <article class="academic-card">
+
+                    <h3>Cameroon GCE Advanced Level</h3>
+
+                    <p class="subtitle">
+                        Five subjects · 2026
+                    </p>
+
+                    <div class="score">24/25 Points</div>
+
+                    <p class="subtitle">
+                        Four A grades and one B grade
+                    </p>
+
+                    <div class="grade-list">
+                        <span class="grade">Biology — A</span>
+                        <span class="grade">Chemistry — A</span>
+                        <span class="grade">Physics — A</span>
+                        <span class="grade">Computer Science — A</span>
+                        <span class="grade">Mathematics — B</span>
+                    </div>
+
+                    <div class="academic-note">
+                        Achieved 24 out of a possible 25 points across
+                        five science and mathematics subjects.
+                    </div>
+
+                </article>
+
+                <article class="academic-card">
+
+                    <h3>Cameroon GCE Ordinary Level</h3>
+
+                    <p class="subtitle">
+                        Eleven subjects
+                    </p>
+
+                    <div class="score">31/33 Points</div>
+
+                    <p class="subtitle">
+                        Nine A grades and two B grades
+                    </p>
+
+                    <div class="grade-list">
+                        <span class="grade">Biology — A</span>
+                        <span class="grade">Chemistry — A</span>
+                        <span class="grade">Physics — A</span>
+                        <span class="grade">Mathematics — A</span>
+                        <span class="grade">Additional Mathematics — A</span>
+                        <span class="grade">Computer Science — A</span>
+                        <span class="grade">Geography — A</span>
+                        <span class="grade">Economics — A</span>
+                        <span class="grade">English — A</span>
+                        <span class="grade">French — B</span>
+                        <span class="grade">Religious Studies — B</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="academic-note">
+                <strong>Educational background:</strong>
+                Government High School Nyanji-Nkambe (Ordinary Level),
+                followed by Government Bilingual High School Nkambe
+                (Advanced Level).
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HONORS -->
+
+    <section id="honors">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="label">Recognition</span>
+                <h2>Honors & Competitions</h2>
+
+                <p>
+                    Recognition of academic performance, consistency
+                    and achievement within my educational community.
+                </p>
+            </div>
+
+            <div class="honors-grid">
+
+                <article class="honor-card">
+
+                    <div class="honor-icon">🏆</div>
+
+                    <div>
+                        <h3>Best Student, GCE Ordinary Level</h3>
+
+                        <p>
+                            Ranked 1st among more than 500 candidates
+                            in Donga-Mantung Division, Cameroon,
+                            with 31 points, including nine A grades.
+                        </p>
+                    </div>
+
+                </article>
+
+                <article class="honor-card">
+
+                    <div class="honor-icon">🎓</div>
+
+                    <div>
+                        <h3>Best A-Level Student Recognition</h3>
+
+                        <p>
+                            Recognised as the best-performing A-Level
+                            student in Donga-Mantung Division,
+                            receiving an academic award of
+                            150,000 FCFA.
+                        </p>
+                    </div>
+
+                </article>
+
+                <article class="honor-card">
+
+                    <div class="honor-icon">⭐</div>
+
+                    <div>
+                        <h3>Valedictorian</h3>
+
+                        <p>
+                            Graduated as valedictorian, reflecting
+                            sustained academic commitment and
+                            achievement throughout secondary school.
+                        </p>
+                    </div>
+
+                </article>
+
+                <article class="honor-card">
+
+                    <div class="honor-icon">📚</div>
+
+                    <div>
+                        <h3>Advanced Academic Performance</h3>
+
+                        <p>
+                            Earned 24/25 Cameroon GCE A-Level points,
+                            with A grades in Biology, Chemistry,
+                            Physics and Computer Science.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ENGINEERING PROJECTS -->
+
+    <section class="projects" id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="label">Building with Code</span>
+                <h2>Featured Engineering Projects</h2>
+
+                <p>
+                    Turning programming concepts into practical
+                    applications, educational tools and engineering
+                    experiments.
+                </p>
+            </div>
+
+            <!-- FLAGSHIP PROJECT -->
+
+            <article class="featured-project">
+
+                <span class="project-tag">
+                    FLAGSHIP PROJECT · EDUCATIONAL TECHNOLOGY
+                </span>
+
+                <h3>0795 CS Studio</h3>
+
+                <p>
+                    An AI-powered Cameroon GCE Advanced Level Computer
+                    Science revision platform designed to make
+                    examination preparation more accessible,
+                    interactive and effective.
+                </p>
+
+                <p>
+                    Built with Python, Google's Gemini AI and Streamlit,
+                    the platform brings together a collection of more
+                    than 2,000 Computer Science revision questions.
+                    It is designed around the Cameroon GCE A-Level
+                    Computer Science curriculum, helping learners
+                    practise concepts and strengthen their
+                    examination readiness.
+                </p>
+
+                <div class="project-stats">
+
+                    <div>
+                        <strong>2,000+</strong>
+                        <span>Revision Questions</span>
+                    </div>
+
+                    <div>
+                        <strong>AI</strong>
+                        <span>Gemini Integration</span>
+                    </div>
+
+                    <div>
+                        <strong>Python</strong>
+                        <span>Core Technology</span>
+                    </div>
+
+                </div>
+
+                <div class="tech-stack">
+                    <span class="tech">Python</span>
+                    <span class="tech">Google Gemini</span>
+                    <span class="tech">Streamlit</span>
+                    <span class="tech">AI Integration</span>
+                    <span class="tech">Educational Technology</span>
+                </div>
+
+                <div class="project-links">
+
+                    <a href="https://mubarak-0795.streamlit.app/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary">
+                        Launch 0795 CS Studio →
+                    </a>
+
+                    <a href="https://github.com/mohammedmubaraksule-tech"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
+                        View GitHub →
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- OTHER PROJECTS -->
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <h3>Python Password Strength Checker</h3>
+
+                    <p>
+                        A programming project exploring password
+                        validation, string processing and the
+                        fundamental principles of evaluating
+                        password strength.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span class="tech">Python</span>
+                        <span class="tech">String Processing</span>
+                        <span class="tech">Security Concepts</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>Electricity Bill Management System</h3>
+
+                    <p>
+                        A Python application exploring how programming
+                        can automate electricity consumption
+                        calculations and billing operations.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span class="tech">Python</span>
+                        <span class="tech">Logic</span>
+                        <span class="tech">Automation</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>Reverse Polish Notation Calculator</h3>
+
+                    <p>
+                        An implementation exploring stack-based
+                        expression evaluation and the computational
+                        principles behind mathematical notation
+                        and arithmetic operations.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span class="tech">Python</span>
+                        <span class="tech">Stacks</span>
+                        <span class="tech">Algorithms</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>Tower of Hanoi</h3>
+
+                    <p>
+                        A recursive programming implementation
+                        exploring function calls, problem
+                        decomposition and algorithmic thinking.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span class="tech">Python</span>
+                        <span class="tech">Recursion</span>
+                        <span class="tech">Algorithms</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>Digital Logic Circuit Experiments</h3>
+
+                    <p>
+                        Practical exploration of digital electronics
+                        through logic gates, truth tables, adders
+                        and multiplexers using Logisim.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span class="tech">Logisim</span>
+                        <span class="tech">Digital Logic</span>
+                        <span class="tech">Computer Architecture</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>KASH Marketplace — UI/UX Design</h3>
+
+                    <p>
+                        Contributing to a mobile marketplace
+                        design initiative focused on making
+                        digital buying and selling more
+                        accessible and practical for users.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span class="tech">Figma</span>
+                        <span class="tech">UI/UX</span>
+                        <span class="tech">Mobile Design</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div style="text-align:center; margin-top:30px;">
+                <a href="https://github.com/mohammedmubaraksule-tech"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                    Explore More on GitHub →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+
+    <section id="leadership">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="label">Impact Beyond Academics</span>
+                <h2>Leadership & Community Impact</h2>
+
+                <p>
+                    Applying knowledge beyond the classroom through
+                    peer mentorship, educational resources and
+                    collaborative STEM initiatives.
+                </p>
+            </div>
+
+            <div class="leadership-grid">
+
+                <article class="leadership-card">
+
+                    <span class="impact-number">400+</span>
+
+                    <h3>Computer Science Peer Mentorship</h3>
+
+                    <p>
+                        Mentored more than 400 Advanced Level
+                        Computer Science students, helping learners
+                        navigate challenging concepts and improve
+                        their understanding of the subject.
+                    </p>
+
+                </article>
+
+                <article class="leadership-card">
+
+                    <span class="impact-number">1,000+</span>
+
+                    <h3>Computer Science Question Bank</h3>
+
+                    <p>
+                        Developed a Computer Science revision
+                        question bank containing more than
+                        1,000 multiple-choice questions to
+                        support examination preparation and
+                        independent learning.
+                    </p>
+
+                </article>
+
+                <article class="leadership-card">
+
+                    <span class="impact-number">2,000+</span>
+
+                    <h3>Afriq Northwest Educational Outreach</h3>
+
+                    <p>
+                        Contributed to educational outreach
+                        through WhatsApp-based tutoring in ICT,
+                        Mathematics and Computer Science,
+                        supporting thousands of learners.
+                    </p>
+
+                </article>
+
+                <article class="leadership-card">
+
+                    <span class="impact-number">22</span>
+
+                    <h3>NELCO Explains Computer Science</h3>
+
+                    <p>
+                        Serving as Graphics Lead and peer facilitator
+                        within a collaborative STEM initiative
+                        supporting 22 Grade 12 GCE A-Level students
+                        preparing for their 2027 examinations.
+                    </p>
+
+                </article>
+
+                <article class="leadership-card">
+
+                    <span class="impact-number">50+</span>
+
+                    <h3>Physics Learning Resources</h3>
+
+                    <p>
+                        Created an advanced Physics data-analysis
+                        guide used by more than 50 students from
+                        my former school to strengthen their
+                        understanding of practical data analysis.
+                    </p>
+
+                </article>
+
+                <article class="leadership-card">
+
+                    <span class="impact-number">20+</span>
+
+                    <h3>ICT Club Engagement</h3>
+
+                    <p>
+                        Participated in school-based ICT learning
+                        and peer engagement, introducing younger
+                        students to computing concepts and
+                        encouraging early interest in technology.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section class="skills" id="skills">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="label">Technical Foundation</span>
+                <h2>Skills & Technologies</h2>
+
+                <p>
+                    Technologies and concepts explored through
+                    independent learning, projects and practical
+                    experimentation.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <h3>Programming</h3>
+                    <p>
+                        Python, problem-solving, functions,
+                        recursion, data structures and
+                        algorithmic thinking.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Development Tools</h3>
+                    <p>
+                        Git, GitHub, Linux command line,
+                        Streamlit and Figma.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Artificial Intelligence</h3>
+                    <p>
+                        Gemini integration, AI-powered
+                        educational applications and
+                        intelligent systems.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Computer Systems</h3>
+                    <p>
+                        Digital logic, computer architecture,
+                        Boolean algebra, logic gates and
+                        circuit simulation.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Web & Application Development</h3>
+                    <p>
+                        HTML, CSS, Python-based applications,
+                        APIs and backend development concepts.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Education & Communication</h3>
+                    <p>
+                        Peer mentoring, technical communication,
+                        educational content development and
+                        collaborative learning.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+        <div class="container">
+
+            <span class="eyebrow">LET'S CONNECT</span>
+
+            <h2>Curiosity Builds Possibilities.</h2>
+
+            <p>
+                I am interested in exploring ideas, collaborating
+                on meaningful engineering projects and building
+                technology that makes knowledge more accessible.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="https://github.com/mohammedmubaraksule-tech"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                    GitHub Profile →
+                </a>
+
+                <a href="https://mubarak-0795.streamlit.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    Try 0795 CS Studio →
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <p>
+            © <span id="year">2026</span>
+            Mubarak Sule Mohammed.
+            Built with curiosity and code.
+        </p>
+
+        <p style="margin-top:5px;">
+            Cameroon · Computer Science · Educational Technology
+        </p>
+
+    </div>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
